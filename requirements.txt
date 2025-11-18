@@ -1,0 +1,13 @@
+google-generativeai
+sqlalchemy
+psycopg2-binary
+pdfplumber
+python-docx
+docx2pdf
+pyyaml
+python-dotenv
+beautifulsoup4
+webdriver-manager
+lxml
+requests
+

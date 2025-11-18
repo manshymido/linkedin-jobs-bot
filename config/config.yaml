@@ -1,0 +1,61 @@
+# Job Search Automation Tool Configuration
+
+# Gemini API Configuration
+gemini:
+  api_key: ${GEMINI_API_KEY}  # Set in .env file
+  model: gemini-pro
+  temperature: 0.7
+  max_tokens: 2048
+
+# Database Configuration
+database:
+  host: ${DB_HOST:localhost}
+  port: ${DB_PORT:5432}
+  name: ${DB_NAME:job_search_db}
+  user: ${DB_USER:postgres}
+  password: ${DB_PASSWORD}  # Set in .env file
+
+# Selenium Configuration
+selenium:
+  headless: false  # Set to true to run in background, false to see browser
+  implicit_wait: 10
+  page_load_timeout: 30
+  script_timeout: 30
+  user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+  window_size: "1920,1080"
+
+# File Paths
+paths:
+  base_resume: "data/base_resume.pdf"  # Your resume (Mohamed_Nabih.pdf) has been copied here
+  generated_resumes: "generated/resumes"
+  generated_cover_letters: "generated/cover_letters"
+
+# Contact Information
+contact:
+  name: "${CONTACT_NAME}"
+  email: "${CONTACT_EMAIL}"
+  phone: "${CONTACT_PHONE}"
+  address: "${CONTACT_ADDRESS:}"
+
+# LinkedIn Configuration
+linkedin:
+  email: "${LINKEDIN_EMAIL}"
+  password: "${LINKEDIN_PASSWORD}"
+  search_keywords: "${LINKEDIN_KEYWORDS:Software Engineer}"
+  search_location: "${LINKEDIN_LOCATION:United States}"
+  max_pages: 5
+  delay_between_pages: 3
+
+# Application Settings
+application:
+  auto_submit: false
+  retry_failed: true
+  max_retries: 3
+  delay_between_applications: 5
+
+# Logging Configuration
+logging:
+  level: INFO
+  file: "logs/job_search.log"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
